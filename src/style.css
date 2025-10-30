@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root{
+    --container-max-width:1280px;
+    
+}
+
+@font-face {
+    font-family: "Helvetica Neue";
+    src: url(./fonts/HelveticaNeue-Medium.otf);
+}
+@font-face {
+    font-family: "Helvetica Neue";
+    src: url(./fonts/HelveticaNeue-Bold.otf);
+    font-weight: 900;
+}
+
+@theme{
+    --font-display: "Helvetica Neue", "sans-serif";
+    --search-color:#f7f7f7;
+    --size-color:#c1c1c1;
+    --button-color:#111111;
+     --breakpoint-xs: 23rem;
+      --fixed-color: #b3b3b3;
+      --content:'GJHGHFHGf';
+}
+
+@layer utilities{
+    .svg-logo{
+        fill: rgb(0, 0, 0);
+    }
+     .svg-logo:hover{
+        fill: #D4D4D4
+    }
+     .svg-icon path{
+        stroke: rgb(0, 0, 0);
+    }
+     .svg-icon:hover path{
+        stroke: #D4D4D4
+    }
+    .disabled {
+        color: #c1c1c1;
+        background-color:#f5f5f5;
+        cursor: not-allowed;
+    }
+      .disabled:hover {
+       border-color: #c1c1c1;
+    }
+
+    .favorite{
+        fill: #111111;
+    }
+}
